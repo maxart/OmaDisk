@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=OmaDisk
+GenericName=Disk Usage Analyzer
+Comment=Map disk usage and collect files to reclaim space
+Exec=omadisk %F
+Icon=omadisk
+Terminal=false
+Categories=System;Filesystem;
+Keywords=Disk;Storage;Space;Usage;Files;Folders;Sunburst;Cleanup;
+StartupWMClass=omadisk
+StartupNotify=true

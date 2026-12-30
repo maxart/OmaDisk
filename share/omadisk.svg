@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>OmaDisk</title>
+  <circle cx="64" cy="64" r="61" fill="#25292f"/>
+  <g fill="none" transform="translate(64 64) scale(1.02)">
+    <circle r="20" stroke-width="13" stroke="#87fc59" stroke-dasharray="49 140" transform="rotate(43)"/>
+    <circle r="20" stroke-width="13" stroke="#586dff" stroke-dasharray="16 140" transform="rotate(188)"/>
+    <circle r="20" stroke-width="13" stroke="#9d58ff" stroke-dasharray="15 140" transform="rotate(239)"/>
+    <circle r="20" stroke-width="13" stroke="#f051d0" stroke-dasharray="15.7 140" transform="rotate(287)"/>
+    <circle r="20" stroke-width="13" stroke="#fe547e" stroke-dasharray="7 140" transform="rotate(337)"/>
+    <circle r="33" stroke-width="10.5" stroke="#fff87b" stroke-dasharray="47 220" transform="rotate(43)"/>
+    <circle r="33" stroke-width="10.5" stroke="#6bfca1" stroke-dasharray="30 220" transform="rotate(128)"/>
+    <circle r="33" stroke-width="10.5" stroke="#56dffc" stroke-dasharray="16 220" transform="rotate(188)"/>
+    <circle r="33" stroke-width="10.5" stroke="#7a97ff" stroke-dasharray="10 220" transform="rotate(219.5)"/>
+    <circle r="33" stroke-width="10.5" stroke="#af7aff" stroke-dasharray="16 220" transform="rotate(239)"/>
+    <circle r="33" stroke-width="10.5" stroke="#e875fb" stroke-dasharray="18 220" transform="rotate(287)"/>
+    <circle r="33" stroke-width="10.5" stroke="#fc84d1" stroke-dasharray="5 220" transform="rotate(322)"/>
+    <circle r="44" stroke-width="8" stroke="#ffac79" stroke-dasharray="33 290" transform="rotate(43)"/>
+    <circle r="44" stroke-width="8" stroke="#ffde80" stroke-dasharray="15 290" transform="rotate(88.5)"/>
+    <circle r="44" stroke-width="8" stroke="#aaff7b" stroke-dasharray="18 290" transform="rotate(128)"/>
+    <circle r="44" stroke-width="8" stroke="#81ffdc" stroke-dasharray="18 290" transform="rotate(155)"/>
+    <circle r="44" stroke-width="8" stroke="#8cdeff" stroke-dasharray="10 290" transform="rotate(188)"/>
+    <circle r="44" stroke-width="8" stroke="#b193ff" stroke-dasharray="12 290" transform="rotate(239)"/>
+    <circle r="44" stroke-width="8" stroke="#dc99ff" stroke-dasharray="19 290" transform="rotate(287)"/>
+    <circle r="51.5" stroke-width="3.6" stroke="#ffc29f" stroke-dasharray="21 330" transform="rotate(43)"/>
+    <circle r="51.5" stroke-width="3.6" stroke="#a0ffc9" stroke-dasharray="12 330" transform="rotate(161)"/>
+    <circle r="51.5" stroke-width="3.6" stroke="#ebb1ff" stroke-dasharray="17 330" transform="rotate(287)"/>
+  </g>
+</svg>
